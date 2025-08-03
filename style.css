@@ -1,0 +1,132 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body, html {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+  }
+  
+  /* Animated Background */
+  .background {
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #1e3c72, #2a5298);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    z-index: -1;
+  }
+  
+  @keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: rgba(0,0,0,0.6);
+    border-radius: 10px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-group input {
+    flex: 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .question {
+    margin-bottom: 1.5rem;
+  }
+  
+  .options label {
+    display: block;
+    margin: 0.3rem 0;
+    cursor: pointer;
+  }
+  
+  .submit-btn {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    background: #28a745;
+    border: none;
+    border-radius:5px;
+    cursor: pointer;
+    color: #fff;
+    transition: background 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    background: #218838;
+  }
+  
+  /* Modal */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index:10;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    overflow:auto;
+    background-color: rgba(0,0,0,0.8);
+  }
+  
+  .modal-content {
+    background-color:#333;
+    margin:10% auto;
+    padding:2rem;
+    border-radius:10px;
+    width:90%;
+    max-width:500px;
+  }
+  
+  .close {
+    color:#aaa;
+    float:right;
+    font-size:28px;
+    cursor:pointer;
+  }
+  
+  .close:hover {
+    color:#fff;
+  }
+  
+  #sheetLink {
+    display:inline-block;
+    margin-top:1rem;
+    color:#0af;
+  }
+  
+  /* Responsive */
+  @media(max-width:600px){
+    .input-group {
+      flex-direction: column;
+    }
+  }
+  

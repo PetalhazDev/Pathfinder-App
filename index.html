@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Science Pathfinder - Mathematics Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background"></div>
+  
+  <div class="container">
+    <h1>Science Pathfinder Mathematics Test</h1>
+    <form id="quizForm">
+      <div class="input-group">
+        <input type="text" id="surname" name="surname" placeholder="Surname" required/>
+        <input type="text" id="firstname" name="firstname" placeholder="First Name" required/>
+      </div>
+
+      <div id="questions"></div>
+
+      <button type="submit" class="submit-btn">Submit Quiz</button>
+    </form>
+  </div>
+
+  <!-- Modal -->
+  <div id="resultModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Quiz Results</h2>
+      <p id="score"></p>
+      <div id="missed"></div>
+      <a id="sheetLink" href="#" target="_blank"> <!--View All Results--></a>
+    </div>
+  </div>
+  <!--
+  <a href="https://docs.google.com/spreadsheets/d/1S4LoTUNg0F6LkoPUE1jZtaAXz4VumZC6ub1UKEOKlqI/edit" target="_blank">View Results in Google Sheet</a>
+-->
+
+  <script src="script.js"></script>
+</body>
+</html>
